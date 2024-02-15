@@ -10,7 +10,7 @@
 
 # Prisma
 
-_Webbutik med brett sortiment av kulörer för dina väggar och möbler. _
+Webbutik med brett sortiment av kulörer för dina väggar och möbler. 
 
 https://github.com/eliaslevander/AgilUtveckling-Team2
 
